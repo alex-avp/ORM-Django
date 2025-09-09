@@ -1,0 +1,27 @@
+﻿**********************
+Inicio de la transcripción de Windows PowerShell
+Hora de inicio: 20250908113717
+Nombre de usuario: LAPTOP-KRMH97L6\alexv
+Usuario RunAs: LAPTOP-KRMH97L6\alexv
+Nombre de la configuración: 
+Máquina: LAPTOP-KRMH97L6 (Microsoft Windows NT 10.0.26100.0)
+Aplicación host: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\alexv\AppData\Local\Programs\Microsoft VS Code\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Id. de proceso: 9652
+PSVersion: 5.1.26100.4202
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.4202
+BuildVersion: 10.0.26100.4202
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+La transcripción ha comenzado. El archivo de salida es consultas.txt
+
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5calexv\x5cOneDrive\x5cDocumentos\x5c9no Semestre\x5cDesarrollo web avanzado\x5clibreria\x5clibreriaPS C:\Users\alexv\OneDrive\Documentos\9no Semestre\Desarrollo web avanzado\libreria\libreria> ]633;B
+(venv) Stop-Transcript
+
+**********************
+Fin de la transcripción de Windows PowerShell
+Hora de finalización: 20250908113915
+**********************
